@@ -27,6 +27,10 @@ XREAL uses NRSDK to develop mixed reality experiences. Using a simple developmen
 
 The information about the operating environment for this project can be found in **[this link](https://xreal.gitbook.io/nrsdk/nrsdk-fundamentals/quickstart-for-android)**.<br/>
 In addition to information about the operating environment, the **[NRSDK](https://xreal.gitbook.io/nrsdk)** also provides guidance on how to utilize the functionalities of the AR glasses offered by XREAL, including example code demonstrations.<br/>
+### Example<br/>
+![image](https://github.com/hyper-gachon/back-end/assets/72659825/20e58928-eba6-403c-ac1e-e694df79a155)<br/>
+
+
 
 # Team member
 - 오진영: backend, api, GPS setting
