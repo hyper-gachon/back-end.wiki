@@ -94,45 +94,45 @@ In addition to information about the operating environment, the **[NRSDK](https:
 
 ### Getting Controller Data<br/>
 
-//Getting available features for current controller, such as magenetometer, remaining battery, haptics, etc.<br/>
-NRInput.GetControllerAvailableFeature();
+`//Getting available features for current controller, such as magenetometer, remaining battery, haptics, etc.<br/>`
+`NRInput.GetControllerAvailableFeature();`
 
-//Get controller's position. For current XREAL device, this will always return Vector3.Zero<br/>
-NRInput.GetPosition();
+`//Get controller's position. For current XREAL device, this will always return Vector3.Zero<br/>`
+`NRInput.GetPosition();`
 
-//Get controller's rotation<br/>
-NRInput.GetRotation();
+`//Get controller's rotation<br/>`
+`NRInput.GetRotation();`
 
-//Get controller type: Phone controller or computing unit controller<br/>
-ControllerType controllerType = NRInput.GetControllerType();
+`//Get controller type: Phone controller or computing unit controller<br/>`
+`ControllerType controllerType = NRInput.GetControllerType();`
 
-//Whether the controller's touch pad is being touched<br/>
-NRInput.IsTouching();
+`//Whether the controller's touch pad is being touched<br/>`
+`NRInput.IsTouching();`
 
-//Getting a Vector2 touch value. Vector2.Zero if not touched<br/>
-NRInput.GetTouch();
+`//Getting a Vector2 touch value. Vector2.Zero if not touched<br/>`
+`NRInput.GetTouch();`
 
-//Get controller's gyroscope data<br/>
-NRInput.GetGyro();
+`//Get controller's gyroscope data<br/>`
+`NRInput.GetGyro();`
 
-//Get controller's accelerometer data<br/>
-NRInput.GetAccel();
+`//Get controller's accelerometer data<br/>`
+`NRInput.GetAccel();`
 
-//Get controller's magnetometer data<br/>
-NRInput.GetMag();
+`//Get controller's magnetometer data<br/>`
+`NRInput.GetMag();`
 
-//Get controller's remaining battery<br/>
-NRInput.GetControllerBattery();
+`//Get controller's remaining battery<br/>`
+`NRInput.GetControllerBattery();`
 
-//Getting the dominant hand<br/>
-ControllerHandEnum domainHand = NRInput.DomainHand;
+`//Getting the dominant hand<br/>`
+`ControllerHandEnum domainHand = NRInput.DomainHand;`
 
-//You could pass in a dominant hand for most of the functions above<br/>
-NRInput.GetRotation(NRInput.DomainHand);
+`//You could pass in a dominant hand for most of the functions above<br/>`
+`NRInput.GetRotation(NRInput.DomainHand);`
         
-//Whether the feature is supported by controller<br/>
-NRInput.GetControllerAvailableFeature(ControllerAvailableFeature.CONTROLLER_AVAILABLE_FEATURE_POSITION);
-NRInput.GetControllerAvailableFeature(ControllerAvailableFeature.CONTROLLER_AVAILABLE_FEATURE_GYRO);
+`//Whether the feature is supported by controller<br/>`
+`NRInput.GetControllerAvailableFeature(ControllerAvailableFeature.CONTROLLER_AVAILABLE_FEATURE_POSITION);`
+`NRInput.GetControllerAvailableFeature(ControllerAvailableFeature.CONTROLLER_AVAILABLE_FEATURE_GYRO);`
 
 # Team member
 - 오진영: backend, api, GPS setting
