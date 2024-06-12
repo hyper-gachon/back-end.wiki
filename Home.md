@@ -34,7 +34,7 @@ In addition to information about the operating environment, the **[NRSDK](https:
 `//returns true if a Trigger button is currently being pressed`
 `NRInput.GetButton(ControllerButton.TRIGGER);`
 
-`//returns true if a Trigger button was pressed down this frame`
+`//returns true if a Trigger button was pressed down this frame<br/>`
 `NRInput.GetButtonDown(ControllerButton.TRIGGER);`
 
 `//returns true if a Trigger button was released this frame`
