@@ -40,6 +40,35 @@ In addition to information about the operating environment, the **[NRSDK](https:
 `//returns true if a Trigger button was released this frame`<br/>
 `NRInput.GetButtonUp(ControllerButton.TRIGGER);`
 
+`//Add button down listeners for right controller's trigger button`<br/>
+`NRInput.AddDownListener(ControllerHandEnum.Right, ControllerButton.TRIGGER, () => { Debug.Log("do sth"); });`
+
+`//Add pressing listeners for right controller's trigger button`<br/>
+`NRInput.AddPressingListener(ControllerHandEnum.Right, ControllerButton.TRIGGER, () => { Debug.Log("do sth"); });`
+
+`//Add button up listeners for right controller's trigger button`<br/>
+`NRInput.AddUpListener(ControllerHandEnum.Right, ControllerButton.TRIGGER, () => { Debug.Log("do sth"); })`<br/>
+
+### Other Controller Events
+
+`/// Event invoked whenever a controller device is connected.`<br/>
+`public static Action OnControllerConnected;`
+
+`/// Event invoked whenever a controller device is disconnected. `<br/>
+`public static Action OnControllerDisconnected;`
+
+`///  Event invoked before controller devices are going to recenter. <`<br/>
+`public static Action OnBeforeControllerRecenter;`
+
+`///  Event invoked whenever controller devices are recentering. `<br/>
+`internal static Action OnControllerRecentering;`
+
+`///  Event invoked whenever controller devices are recentered. `<br/>
+`public static Action OnControllerRecentered;`
+
+`/// Event invoked whenever controller devices states are updated. `<br/>
+`public static Action OnControllerStatesUpdated;`
+
 
 
 
