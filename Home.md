@@ -25,7 +25,8 @@ XREAL uses NRSDK to develop mixed reality experiences. Using a simple developmen
 
 **Spatial Anchor** provides the ability to create anchors that can be shared across different sessions and devices. These anchors are used to accurately place and maintain virtual objects at physical locations, even if the user relaunches the application.<br/><br/>
 
-The information about the operating environment for this project can be found in [this link](https://xreal.gitbook.io/nrsdk/nrsdk-fundamentals/quickstart-for-android).<br/>
+The information about the operating environment for this project can be found in **[this link](https://xreal.gitbook.io/nrsdk/nrsdk-fundamentals/quickstart-for-android)**.<br/>
+In addition to information about the operating environment, the **[NRSDK](https://xreal.gitbook.io/nrsdk)** also provides guidance on how to utilize the functionalities of the AR glasses offered by XREAL, including example code demonstrations.<br/>
 
 # Team member
 - 오진영: backend, api, GPS setting
