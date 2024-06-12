@@ -23,7 +23,9 @@ XREAL uses NRSDK to develop mixed reality experiences. Using a simple developmen
 
 **Depth Mesh** utilizes advanced visual algorithms and tracking cameras to generate a 3D representation of the environment. By analyzing the visual data, it calculates the depth and geometry of objects, constructing continuous mesh matching a diverse array of surfaces of the environment. Depth mesh enhances the level of interactions between virtual objects and the real world, providing a significant boost to real-time occlusion rendering and collision detection between virtual and physical contents. As the glasses move, the mesh is dynamically updated, reflecting changes in the environment and offering real-time spatial awareness for applications.<br/>
 
-**Spatial Anchor** provides the ability to create anchors that can be shared across different sessions and devices. These anchors are used to accurately place and maintain virtual objects at physical locations, even if the user relaunches the application.<br/>
+**Spatial Anchor** provides the ability to create anchors that can be shared across different sessions and devices. These anchors are used to accurately place and maintain virtual objects at physical locations, even if the user relaunches the application.<br/><br/>
+
+The information about the operating environment for this project can be found in [this link](https://xreal.gitbook.io/nrsdk/nrsdk-fundamentals/quickstart-for-android).<br/>
 
 # Team member
 - 오진영: backend, api, GPS setting
