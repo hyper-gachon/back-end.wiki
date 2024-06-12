@@ -29,6 +29,17 @@ The information about the operating environment for this project can be found in
 In addition to information about the operating environment, the **[NRSDK](https://xreal.gitbook.io/nrsdk)** also provides guidance on how to utilize the functionalities of the AR glasses offered by XREAL, including example code demonstrations.<br/>
 ### Example<br/>
 ![image](https://github.com/hyper-gachon/back-end/assets/72659825/20e58928-eba6-403c-ac1e-e694df79a155)<br/>
+![image](https://github.com/hyper-gachon/back-end/assets/72659825/351089d6-f3b7-484a-b7c7-589fb0210bd1)<br/>
+**Example Code**<br/><br/>
+`//returns true if a Trigger button is currently being pressed
+NRInput.GetButton(ControllerButton.TRIGGER);
+
+//returns true if a Trigger button was pressed down this frame
+NRInput.GetButtonDown(ControllerButton.TRIGGER);
+
+//returns true if a Trigger button was released this frame
+NRInput.GetButtonUp(ControllerButton.TRIGGER);`
+
 
 
 
