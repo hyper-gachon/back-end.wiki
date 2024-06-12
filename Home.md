@@ -13,6 +13,7 @@ Enjoy a more comfortable school life using AR glasses
 - 서한결: crawling, nreal visualizing
 - 김주혜: frontend - Advertising Registration Page
 - 강은식: nreal, GPS tracking
-
+- 반재현: plan
+- 오명석: docs
 
 
