@@ -6,6 +6,7 @@ Enjoy a more comfortable school life using AR glasses
 # Project
 **Gachon University Graduation project**<br/><br/>
 ![image](https://github.com/hyper-gachon/back-end/assets/52482199/1311a601-7aa4-4aa8-bc67-fa2682c75818)
+Hypergatheon is a project that aims to deliver location-based information more effectively to people through the use of AR glasses
 
 # Team member
 - 오진영: backend, api, GPS setting
